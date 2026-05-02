@@ -1,0 +1,20 @@
+# Archivo de personajes del juego Epic Adventure
+# Formato: NOMBRE, ROL, HP, DEF, ATK, IMAGEN
+# Roles: ataque - defensa - balanceado
+# HP máx: 200  -  ATK máx: 50  -  DEF máx: 50
+ 
+Hollow Knight,ataque,90,12,48,hollow_knight.png
+Pikachu,ataque,80,10,45,pikachu.png
+Baby Yoda,balanceado,120,28,28,baby_yoda.png
+Mario,defensa,160,40,15,mario.png
+Totoro,defensa,180,45,10,totoro.png
+Master Chief,balanceado,130,25,30,master_chief.png
+Pac-Man,defensa,170,42,12,pac_man.png
+Batman,ataque,95,14,44,batman.png
+Donkey Kong,balanceado,140,22,32,donkey_kong.png
+Doom Slayer,ataque,100,8,50,doom_slayer.png
+Popeye,balanceado,125,20,30,popeye.png
+Cuphead,balanceado,110,24,33,cuphead.png
+Jake el Perro,defensa,175,38,14,jake_el_perro.png
+Wall-E,defensa,165,44,10,wall_e.png
+Sans,ataque,85,10,46,sans.png
